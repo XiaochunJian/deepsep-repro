@@ -1,0 +1,159 @@
+diff --git a/prediction/homology.py b/prediction/homology.py
+index dcd8093..6554a67 100644
+--- a/prediction/homology.py
++++ b/prediction/homology.py
+@@ -26,7 +26,12 @@ def diamond_func(query, out, program_path, threads):
+     logging.info('DIAMOND prediction starts on the dataset')
+ 
+     program = program_path # './diamond_v2.1.8/diamond'
+-    db_path = '/home/xiaoyao/data1/deep-Sep/model/diamond/db.dmnd'
++    # 原版写死了作者自己的 Linux 路径；改为仓库内相对路径，可用环境变量覆盖
++    _repo = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++    db_path = os.environ.get(
++        'DEEPSEP_DIAMOND_DB',
++        os.path.join(_repo, 'model', 'diamond', 'db.dmnd')
++    )
+     outfmt = '6 stitle qseqid sseqid pident length mismatch gapopen qstart qend sstart send sseq_gapped qseq_gapped evalue bitscore'
+ 
+     command = f"{program} blastp --db {db_path} -q {query} --out {out} --outfmt {outfmt} --threads {threads} --masking 0 --ultra-sensitive --max-target-seqs 100 --id 20 -e 1e-2"
+@@ -152,4 +157,10 @@ def analysis(result_output_dir, diamond_pred_results):
+ 
+         print('Candidates: ' + str(len(all_matched_seqs_tup)), file=f, flush=True)
+ 
+-    return pd.read_csv(os.path.join(result_output_dir, 'preliminary_result.csv'), names=['qseqid'])
++    # 修复：qseqid 里常含逗号（NCBI contig 描述如 "..._k141_380384, whole genome sequence"），
++    # 原版用 pd.read_csv 会被逗号拆列，导致 ID 被截断、main.py 里 isin 永远匹配不上、
++    # final_results.csv 变成空文件。这里改为按行读取，保证 ID 原样保留。
++    pre_path = os.path.join(result_output_dir, 'preliminary_result.csv')
++    with open(pre_path, 'r', encoding='utf-8') as fh:
++        ids = [line.strip() for line in fh if line.strip()]
++    return pd.DataFrame({'qseqid': ids})
+diff --git a/prediction/main.py b/prediction/main.py
+index 8fa6fbf..385ba78 100644
+--- a/prediction/main.py
++++ b/prediction/main.py
+@@ -5,7 +5,11 @@ import torch.nn as nn
+ from Bio import SeqIO
+ from transformers import AutoTokenizer, AutoModel, logging
+ logging.set_verbosity_error()
+-from creat_ORF import *
++# 候选生成模块：默认用原版；设环境变量 DEEPSEP_FIXED_ORF=1 可切到改进版（无需改代码）
++if os.environ.get('DEEPSEP_FIXED_ORF') == '1':
++    from creat_ORF_fixed import *
++else:
++    from creat_ORF import *
+ from data_loader import DeepSepDataset
+ from torch.utils.data import DataLoader
+ from utils import run_DeepSep_neural_net
+@@ -33,9 +37,16 @@ if __name__ == '__main__':
+     parser = argparse.ArgumentParser()
+     parser.add_argument('-sequence_file', type=str, help='path to FASTA file')
+     parser.add_argument('-diamond_program_path', help='path', required=True)
++    parser.add_argument('-threads', type=int, default=8, help='DIAMOND threads (default 8)')
++    parser.add_argument('-batch_size', type=int, default=128,
++                        help='模型推理 batch size（默认 128；6 GB 显存下 512/1024 会爆显存并慢 9 倍）')
+     args = parser.parse_args()
+ 
+-    prefix_location = f'./tmp'
++    # 让脚本与工作目录无关：路径都基于脚本位置解析
++    _here = os.path.dirname(os.path.abspath(__file__))
++    _repo = os.path.dirname(_here)
++    _model_dir = os.path.join(_repo, 'model')
++    prefix_location = os.path.join(_here, 'tmp')
+ 
+     try:
+         fasta_record = list(SeqIO.parse(args.sequence_file, "fasta"))
+@@ -44,23 +55,33 @@ if __name__ == '__main__':
+     except ValueError:
+         parser.error(f"Invalid FASTA format: {args.sequence_file}")
+ 
+-    df_sentences = creat_ORF_main_func(fasta_record, f'{prefix_location}/ORFs')
++    df_sentences = creat_ORF_main_func(fasta_record, os.path.join(prefix_location, 'ORFs'))
+ 
+     df_sentences['sequence'] = df_sentences['sequence'].apply(lambda x: seq2kmer(str(x)))
+ 
+     device = 'cuda' if torch.cuda.is_available() else 'cpu'
+ 
+-    tokenizer = AutoTokenizer.from_pretrained('../model/tokenizer')
+-    model = DeepSep_neural_net(AutoModel.from_pretrained('../model/checkpoint-11007')).to(device)
+-    checkpoint = torch.load('../model/best_checkpoint.pth.tar', map_location=torch.device(device))
+-    model.load_state_dict(checkpoint['state_dict'])
++    tokenizer = AutoTokenizer.from_pretrained(os.path.join(_model_dir, 'tokenizer'))
++    model = DeepSep_neural_net(AutoModel.from_pretrained(os.path.join(_model_dir, 'checkpoint-11007'))).to(device)
++    checkpoint = torch.load(os.path.join(_model_dir, 'best_checkpoint.pth.tar'), map_location=torch.device(device))
++    model.load_state_dict(checkpoint['state_dict'], strict=False)  # 兼容 position_ids 等常量 buffer
+ 
+     DeepSep_dataset = DeepSepDataset(df_sentences, max_length=300, tokenizer=tokenizer)
+-    DeepSep_dataloader = DataLoader(DeepSep_dataset, batch_size=1024, shuffle=False)
++    DeepSep_dataloader = DataLoader(DeepSep_dataset, batch_size=args.batch_size, shuffle=False)
+ 
+     dl_result = run_DeepSep_neural_net(model, DeepSep_dataloader, device)
+     dl_result.to_csv(os.path.join(prefix_location, 'dl_result.csv'), index=False)
+ 
++    # DEEPSEP_SKIP_DIAMOND=1 时跳过同源过滤，只输出模型阳性结果。
++    # 用于算力/时间不足时快速验证，或专门评估"模型层"效果。
++    if os.environ.get('DEEPSEP_SKIP_DIAMOND') == '1':
++        pos = dl_result[dl_result['pre_label'] == 1]
++        merged = df_sentences[df_sentences['header'].isin(pos['header'])]
++        out_csv = os.path.join(prefix_location, 'final_results.csv')
++        merged[['header', 'nt', 'nr']].to_csv(out_csv, index=False)
++        print(f'[SKIP_DIAMOND] 候选 {len(dl_result)} 条，模型阳性 {len(pos)} 条 -> {out_csv}')
++        raise SystemExit(0)
++
+     diamond_input = f'{prefix_location}/homology/diamond_input.fasta'
+     diamond_pred_output = f'{prefix_location}/homology/diamond_pred_result.txt'
+     result_output_dir = f'{prefix_location}/homology'
+@@ -72,7 +93,7 @@ if __name__ == '__main__':
+ 
+     with open(diamond_input, 'r') as diamond_input_file:
+         if diamond_input_file.readline():
+-            diamond_func(diamond_input, diamond_pred_output, args.diamond_program_path, threads=160)
++            diamond_func(diamond_input, diamond_pred_output, args.diamond_program_path, threads=args.threads)
+ 
+             with open(diamond_pred_output, 'r') as file:
+                 if file.readline():
+diff --git a/test.py b/test.py
+index 2fd6e0d..34f0a9e 100644
+--- a/test.py
++++ b/test.py
+@@ -22,7 +22,8 @@ class MyDataset(Dataset):
+         self.sequence = df['sequence']
+         self.label = df['label']
+         self.header = df['header']
+-        self.orf = df['ori_ORF']
++        # 原版要求 ori_ORF 列；仓库自带的 test_sample.csv 没有该列，这里做兼容处理
++        self.orf = df['ori_ORF'] if 'ori_ORF' in df.columns else df['header']
+ 
+     def __getitem__(self, index):
+         sequence = self.sequence[index]
+@@ -67,6 +68,7 @@ if __name__ == '__main__':
+     parser.add_argument('-output_path', help='path')
+     parser.add_argument('-max_length', help='num')
+     parser.add_argument('-hidden_size', help='num')
++    parser.add_argument('-batch_size', help='num', default=128)
+     args = parser.parse_args()
+ 
+     hidden_size = int(args.hidden_size)
+@@ -79,7 +81,8 @@ if __name__ == '__main__':
+     max_length = int(args.max_length)
+ 
+     test_dataset = MyDataset(test_df)
+-    test_dataloader = DataLoader(test_dataset, batch_size=1024, shuffle=False)
++    # 原版写死 1024：在 6 GB 显存上会爆显存、速度反而慢约 9 倍；改为可配置，默认 128
++    test_dataloader = DataLoader(test_dataset, batch_size=int(args.batch_size), shuffle=False)
+ 
+     tokenizer = AutoTokenizer.from_pretrained(args.tokenizer)
+ 
+@@ -91,7 +94,11 @@ if __name__ == '__main__':
+     model = Mymodel(AutoModel.from_pretrained(args.pretrained_model), hidden_size).to(device) # load pre-trained model
+ 
+     print('model loaded ---->>')
+-    model.load_state_dict(checkpoint['state_dict'])
++    # transformers 4.29 的 position_ids 是持久化 buffer，作者保存权重时用的是更新版本，
++    # 因此这里用 strict=False 兼容（缺的只是常量 buffer，不影响数值）
++    _miss, _unexp = model.load_state_dict(checkpoint['state_dict'], strict=False)
++    if _miss or _unexp:
++        print(f'[兼容处理] missing={list(_miss)[:5]} unexpected={list(_unexp)[:5]}')
+ 
+     loss = nn.CrossEntropyLoss()
+     # opt = torch.optim.AdamW(model.parameters(), lr=lr) # , weight_decay=0.0025

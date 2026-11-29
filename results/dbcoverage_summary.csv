@@ -1,0 +1,299 @@
+﻿organism,protein,best_pident,verdict
+Afipia carboxidovorans OM5,Formate dehydrogenase alpha subunit 1,100.0,HIT
+Afipia carboxidovorans OM5,Formate dehydrogenase alpha subunit 2,100.0,HIT
+Treponema pedis str. T A4,Formate dehydrogenase alpha subunit 3,100.0,HIT
+Treponema pedis str. T A4,Thioredoxin (Trx),100.0,HIT
+Treponema pedis str. T A4,Hypothetical protein predicted in Moorella thermoacetica 1,100.0,HIT
+Treponema sp. OMZ 790,Glutathione peroxidase (GPX)-like protein,95.5,HIT
+Aminobacterium sp. MB27-C1,Glycine reductase complex selenoprotein A 2,96.2,HIT
+Aminobacterium sp. MB27-C1,Glycine reductase complex selenoprotein B 4,92.4,HIT
+Desulfosarcina ovata subsp. ovata oXyS1,Fe-S oxidoreductase-like protein 1,93.9,HIT
+Desulfosarcina ovata subsp. ovata oXyS1,Fe-S oxidoreductase-like protein 2,90.2,HIT
+Desulfosarcina ovata subsp. ovata oXyS1,Coenzyme F420-reducing hydrogenase delta subunit 2,92.3,HIT
+Desulfosarcina ovata subsp. ovata oXyS1,Tetrathionate reductase family octaheme c-type cytochrome,100.0,HIT
+Desulfosarcina widdelii PP31,Coenzyme F420-reducing hydrogenase delta subunit 2,97.1,HIT
+Desulfosarcina widdelii PP31,Coenzyme F420-reducing hydrogenase delta subunit 3,95.1,HIT
+Desulfosarcina widdelii PP31,DsbA-like protein 1,91.8,HIT
+Desulfosarcina widdelii PP31,DsbA-like protein 2,96.0,HIT
+Desulfosarcina widdelii PP31,Fe-S oxidoreductase-like protein 1,90.2,HIT
+Desulfosarcina widdelii PP31,Fe-S oxidoreductase-like protein 2,91.6,HIT
+Desulfosarcina widdelii PP31,Glycine reductase complex selenoprotein B,92.2,HIT
+Desulfosarcina widdelii PP31,LULAXC family (seleno)protein,100.0,HIT
+Geobacter sulfurreducens PL,Formate dehydrogenase alpha subunit,93.7,HIT
+Geobacter sulfurreducens PL,Glutaredoxin (Grx),100.0,HIT
+Geobacter sulfurreducens PL,Hypothetical protein predicted in Geobacter lovleyi,100.0,HIT
+Geobacter sulfurreducens PL,Mercury methylation corrinoid protein HgcA,100.0,HIT
+Geobacter sulfurreducens PL,MtrB/PioB family outer membrane beta-barrel protein,99.9,HIT
+Syntrophotalea acetylenica DSM 3246,Thioredoxin (Trx),100.0,HIT
+Syntrophotalea acetylenica DSM 3246,Formate dehydrogenase alpha subunit 2,91.0,HIT
+Occallatibacter riparius DSM 25168,AhpD-like protein,62.4,MISS
+Occallatibacter riparius DSM 25168,Deiodinase-like protein,69.5,MISS
+Afipia carboxidovorans OM5,Formate dehydrogenase alpha subunit,56.6,MISS
+Treponema pedis str. T A4,Glycine reductase complex selenoprotein A,88.5,MISS
+Treponema pedis str. T A4,Glycine reductase complex selenoprotein B 1,86.9,MISS
+Treponema pedis str. T A4,Glycine reductase complex selenoprotein B 2,71.1,MISS
+Treponema pedis str. T A4,Glycine reductase complex selenoprotein B 3,80.2,MISS
+Treponema pedis str. T A4,Hypothetical protein predicted in Moorella thermoacetica 2,46.7,MISS
+Treponema pedis str. T A4,Arsenite methyltransferase,66.1,MISS
+Treponema sp. OMZ 790,Selenophosphate synthetase,75.1,MISS
+Treponema sp. OMZ 790,Hypothetical protein predicted in Moorella thermoacetica 1,70.7,MISS
+Treponema sp. OMZ 790,Hypothetical protein predicted in Moorella thermoacetica 2,,MISS
+Treponema sp. OMZ 790,Thioredoxin (Trx),77.1,MISS
+Treponema sp. OMZ 790,Arsenite methyltransferase,87.2,MISS
+Treponema sp. OMZ 790,Selenophosphate synthetase,68.4,MISS
+Treponema sp. OMZ 790,Glycine reductase complex selenoprotein B,80.7,MISS
+Aminobacterium sp. MB27-C1,Glycine reductase complex selenoprotein A,88.5,MISS
+Aminobacterium sp. MB27-C1,Glycine reductase complex selenoprotein A 1,72.8,MISS
+Aminobacterium sp. MB27-C1,Glycine reductase complex selenoprotein B 1,56.0,MISS
+Aminobacterium sp. MB27-C1,Glycine reductase complex selenoprotein B 2,47.2,MISS
+Aminobacterium sp. MB27-C1,Glycine reductase complex selenoprotein B 3,57.4,MISS
+Aminobacterium sp. MB27-C1,Glycine reductase complex selenoprotein B 5,61.0,MISS
+Aminobacterium sp. MB27-C1,Methionine sulfoxide reductase A,69.3,MISS
+Aminobacterium sp. MB27-C1,CC/Se motif family (seleno)protein,76.1,MISS
+Aminobacterium sp. MB27-C1,Selenophosphate synthetase,82.8,MISS
+Aminobacterium sp. MB27-C1,YeeE/YedE family protein,80.5,MISS
+Aminobacterium sp. MB27-C1,Peroxiredoxin (Prx),83.8,MISS
+Cloacibacillus porcorum CL-84 (T),Thioredoxin (Trx),71.4,MISS
+Cloacibacillus porcorum CL-84 (T),Thioredoxin (Trx),54.7,MISS
+Cloacibacillus porcorum CL-84 (T),Glycine reductase complex selenoprotein A,82.6,MISS
+Cloacibacillus porcorum CL-84 (T),(2Fe-2S)-binding protein (copper chaperone Copz family) form 1,54.2,MISS
+Cloacibacillus porcorum CL-84 (T),Glutaredoxin (Grx),70.0,MISS
+Cloacibacillus porcorum CL-84 (T),"FAD-dependent oxidoreductase (CoA-disulfide reductase, NADH oxidase)",87.9,MISS
+Cloacibacillus porcorum CL-84 (T),Arsenate reductase,61.7,MISS
+Cloacibacillus porcorum CL-84 (T),Arsenite methyltransferase,47.5,MISS
+Cloacibacillus porcorum CL-84 (T),Formate dehydrogenase alpha subunit,61.8,MISS
+Cloacibacillus porcorum CL-84 (T),Selenophosphate synthetase,60.9,MISS
+Cloacibacillus porcorum CL-84 (T),UGSC-containing protein,30.2,MISS
+Cloacibacillus porcorum CL-84 (T),Glycine reductase complex selenoprotein B 1,60.2,MISS
+Cloacibacillus porcorum CL-84 (T),Glycine reductase complex selenoprotein B 2,55.7,MISS
+Cloacibacillus porcorum CL-84 (T),Glycine reductase complex selenoprotein B 3,74.1,MISS
+Cloacibacillus porcorum CL-84 (T),Glycine reductase complex selenoprotein B 4,72.2,MISS
+Cloacibacillus porcorum CL-84 (T),Glycine reductase complex selenoprotein B 5,67.5,MISS
+Cloacibacillus porcorum CL-84 (T),Glycine reductase complex selenoprotein B 6,66.7,MISS
+Cloacibacillus porcorum CL-84 (T),Glycine reductase complex selenoprotein B 7,53.6,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Glycine reductase complex selenoprotein B 8,51.1,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Hypothetical protein OS_HP3 1,,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Hypothetical protein OS_HP3 2,50.0,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Peroxiredoxin (Prx),80.4,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Hypothetical protein predicted in Geobacter lovleyi,,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,DsbG-like protein 1,52.5,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,DsbG-like protein 2,49.2,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Rhodanese-like domain-containing protein 1,34.8,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Rhodanese-like domain-containing protein 2,37.4,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Formate dehydrogenase alpha subunit 1,89.3,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Formate dehydrogenase alpha subunit 2,84.0,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Heterodisulfide reductase alpha subunit 1,87.6,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Heterodisulfide reductase alpha subunit 2,77.7,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Heterodisulfide reductase alpha subunit 3,74.1,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,HesB-like protein,83.1,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,DUF1573 domain-containing protein,60.6,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Selenophosphate synthetase,79.4,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,AhpC/TSA family protein,60.8,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Coenzyme F420-reducing hydrogenase delta subunit 1,61.7,MISS
+Desulfosarcina ovata subsp. ovata oXyS1,Coenzyme F420-reducing hydrogenase delta subunit 3,88.6,MISS
+Desulfosarcina sp. BuS5,DsbA-like protein,60.3,MISS
+Desulfosarcina sp. BuS5,AhpC/TSA family protein,45.9,MISS
+Desulfosarcina sp. BuS5,Coenzyme F420-reducing hydrogenase delta subunit 1,81.8,MISS
+Desulfosarcina sp. BuS5,Coenzyme F420-reducing hydrogenase delta subunit 2,48.4,MISS
+Desulfosarcina sp. BuS5,Distant Grx-like protein 1,49.3,MISS
+Desulfosarcina sp. BuS5,DUF1573 domain-containing protein,49.0,MISS
+Desulfosarcina sp. BuS5,DUF166 domain-containing protein,57.0,MISS
+Desulfosarcina sp. BuS5,Fe-S oxidoreductase-like protein,84.1,MISS
+Desulfosarcina sp. BuS5,Formate dehydrogenase alpha subunit,74.8,MISS
+Desulfosarcina sp. BuS5,HesB-like protein,54.4,MISS
+Desulfosarcina sp. BuS5,Heterodisulfide reductase alpha subunit 1,78.9,MISS
+Desulfosarcina sp. BuS5,Heterodisulfide reductase alpha subunit 2,68.2,MISS
+Desulfosarcina sp. BuS5,Peroxiredoxin (Prx),69.0,MISS
+Desulfosarcina sp. BuS5,Rhodanese-related sulfurtransferase COG0607 form 1,46.0,MISS
+Desulfosarcina sp. BuS5,Selenophosphate synthetase,73.5,MISS
+Desulfosarcina widdelii PP31,SO_0444 family Cu/Zn efflux transporter,64.2,MISS
+Desulfosarcina widdelii PP31,(2Fe-2S)-binding protein (copper chaperone Copz family) form 1,62.7,MISS
+Desulfosarcina widdelii PP31,AhpC/TSA family protein 1,76.0,MISS
+Desulfosarcina widdelii PP31,AhpC/TSA family protein 2,34.6,MISS
+Desulfosarcina widdelii PP31,Arsenite methyltransferase,56.5,MISS
+Desulfosarcina widdelii PP31,Coenzyme F420-reducing hydrogenase alpha subunit,77.2,MISS
+Desulfosarcina widdelii PP31,Coenzyme F420-reducing hydrogenase delta subunit 1,83.0,MISS
+Desulfosarcina widdelii PP31,Coenzyme F420-reducing hydrogenase delta subunit 4,78.7,MISS
+Desulfosarcina widdelii PP31,Coenzyme F420-reducing hydrogenase delta subunit 5,68.8,MISS
+Desulfosarcina widdelii PP31,DsrE-like protein,85.4,MISS
+Desulfosarcina widdelii PP31,DUF1573 domain-containing protein,60.4,MISS
+Desulfosarcina widdelii PP31,DUF2284 domain-containing protein,52.8,MISS
+Desulfosarcina widdelii PP31,"FAD-dependent oxidoreductase (CoA-disulfide reductase, NADH oxidase)",79.6,MISS
+Desulfosarcina widdelii PP31,Formate dehydrogenase alpha subunit 1,89.5,MISS
+Desulfosarcina widdelii PP31,Formate dehydrogenase alpha subunit 2,74.9,MISS
+Desulfosarcina widdelii PP31,Formate dehydrogenase alpha subunit 3,81.0,MISS
+Desulfosarcina widdelii PP31,Formate dehydrogenase alpha subunit 4,87.5,MISS
+Desulfosarcina widdelii PP31,HesB-like protein 1,46.5,MISS
+Desulfosarcina widdelii PP31,HesB-like protein 2,84.6,MISS
+Desulfosarcina widdelii PP31,Heterodisulfide reductase alpha subunit 1,63.4,MISS
+Desulfosarcina widdelii PP31,Heterodisulfide reductase alpha subunit 2,83.9,MISS
+Desulfosarcina widdelii PP31,Heterodisulfide reductase alpha subunit 3,88.8,MISS
+Desulfosarcina widdelii PP31,Hypothetical protein OS_HP3,47.2,MISS
+Desulfosarcina widdelii PP31,Hypothetical protein predicted in Geobacter lovleyi,,MISS
+Desulfosarcina widdelii PP31,Methionine sulfoxide reductase A,63.1,MISS
+Desulfosarcina widdelii PP31,Peroxiredoxin (Prx) 1,77.5,MISS
+Desulfosarcina widdelii PP31,Peroxiredoxin (Prx) 2,78.8,MISS
+Desulfosarcina widdelii PP31,Putative mercuric reductase,35.6,MISS
+Desulfosarcina widdelii PP31,Selenophosphate synthetase,80.6,MISS
+Desulfosarcina widdelii PP31,Tetrathionate reductase family octaheme c-type cytochrome,82.9,MISS
+Desulfolithobacter dissulfuricans GF1,YeeE/YedE family protein,54.7,MISS
+Desulfolithobacter dissulfuricans GF1,LULAXC family (seleno)protein 1,,MISS
+Desulfolithobacter dissulfuricans GF1,LULAXC family (seleno)protein 2,54.7,MISS
+Desulfolithobacter dissulfuricans GF1,Rhodanese-like domain-containing protein,51.4,MISS
+Desulfolithobacter dissulfuricans GF1,Rhodanese-related sulfurtransferase COG0607 form 1,44.6,MISS
+Desulfolithobacter dissulfuricans GF1,Selenoprotein W (SELENOW)-like protein,58.1,MISS
+Desulfolithobacter dissulfuricans GF1,Selenophosphate synthetase,68.5,MISS
+Desulfolithobacter dissulfuricans GF1,Peroxiredoxin (Prx),75.0,MISS
+Desulfolithobacter dissulfuricans GF1,Heterodisulfide reductase alpha subunit 1,72.1,MISS
+Desulfolithobacter dissulfuricans GF1,Heterodisulfide reductase alpha subunit 2,71.7,MISS
+Desulfolithobacter dissulfuricans GF1,HesB-like protein,60.2,MISS
+Desulfolithobacter dissulfuricans GF1,Formate dehydrogenase alpha subunit 1,77.9,MISS
+Desulfolithobacter dissulfuricans GF1,Formate dehydrogenase alpha subunit 2,53.8,MISS
+Desulfolithobacter dissulfuricans GF1,Formate dehydrogenase alpha subunit 3,54.3,MISS
+Desulfolithobacter dissulfuricans GF1,Fe-S oxidoreductase-like protein 1,54.2,MISS
+Desulfolithobacter dissulfuricans GF1,Fe-S oxidoreductase-like protein 2,68.0,MISS
+Desulfolithobacter dissulfuricans GF1,DsbG-like protein,46.9,MISS
+Desulfolithobacter dissulfuricans GF1,cytochrome c family protein,66.4,MISS
+Desulfolithobacter dissulfuricans GF1,Coenzyme F420-reducing hydrogenase delta subunit 1,73.6,MISS
+Desulfolithobacter dissulfuricans GF1,Coenzyme F420-reducing hydrogenase delta subunit 2,75.2,MISS
+Desulfolithobacter dissulfuricans GF1,Coenzyme F420-reducing hydrogenase alpha subunit,81.3,MISS
+Desulfolithobacter dissulfuricans GF1,Arsenate reductase-like protein,64.9,MISS
+Desulfosediminicola flagellatus IMCC35005,Putative mercuric reductase,,MISS
+Desulfosediminicola flagellatus IMCC35005,(2Fe-2S)-binding_protein_(copper_chaperone_Copz_family)_form_1,63.3,MISS
+Desulfosediminicola flagellatus IMCC35005,AhpC/TSA family protein,48.3,MISS
+Desulfosediminicola flagellatus IMCC35005,Arsenate reductase-like protein,54.5,MISS
+Desulfosediminicola flagellatus IMCC35005,Arsenite methyltransferase,47.2,MISS
+Desulfosediminicola flagellatus IMCC35005,Coenzyme F420-reducing hydrogenase alpha subunit,81.3,MISS
+Desulfosediminicola flagellatus IMCC35005,Coenzyme F420-reducing hydrogenase delta subunit 1,71.3,MISS
+Desulfosediminicola flagellatus IMCC35005,Coenzyme F420-reducing hydrogenase delta subunit 2,63.9,MISS
+Desulfosediminicola flagellatus IMCC35005,Coenzyme F420-reducing hydrogenase delta subunit 3,77.4,MISS
+Desulfosediminicola flagellatus IMCC35005,Coenzyme F420-reducing hydrogenase delta subunit 4,52.5,MISS
+Desulfosediminicola flagellatus IMCC35005,Coenzyme F420-reducing hydrogenase delta subunit 5,77.0,MISS
+Desulfosediminicola flagellatus IMCC35005,Coenzyme F420-reducing hydrogenase delta subunit 6,82.4,MISS
+Desulfosediminicola flagellatus IMCC35005,Coenzyme F420-reducing hydrogenase delta subunit 7,60.4,MISS
+Desulfosediminicola flagellatus IMCC35005,D-proline reductase,49.6,MISS
+Desulfosediminicola flagellatus IMCC35005,DsbA-like protein,55.3,MISS
+Desulfosediminicola flagellatus IMCC35005,DsbG-like protein 1,50.0,MISS
+Desulfosediminicola flagellatus IMCC35005,DsbG-like protein 2,43.9,MISS
+Desulfosediminicola flagellatus IMCC35005,DUF166 domain-containing protein,60.2,MISS
+Desulfosediminicola flagellatus IMCC35005,Fe-S oxidoreductase-like protein 1,76.1,MISS
+Desulfosediminicola flagellatus IMCC35005,Fe-S oxidoreductase-like protein 2,77.3,MISS
+Desulfosediminicola flagellatus IMCC35005,Fe-S oxidoreductase-like protein 3,73.6,MISS
+Desulfosediminicola flagellatus IMCC35005,Fe-S oxidoreductase-like protein 4,75.9,MISS
+Desulfosediminicola flagellatus IMCC35005,Formate dehydrogenase alpha subunit 1,79.4,MISS
+Desulfosediminicola flagellatus IMCC35005,Formate dehydrogenase alpha subunit 2,81.9,MISS
+Desulfosediminicola flagellatus IMCC35005,Formate dehydrogenase alpha subunit 3,68.4,MISS
+Desulfosediminicola flagellatus IMCC35005,Formate dehydrogenase alpha subunit 4,51.9,MISS
+Desulfosediminicola flagellatus IMCC35005,HesB-like protein,56.9,MISS
+Desulfosediminicola flagellatus IMCC35005,Heterodisulfide reductase alpha subunit 1,60.9,MISS
+Desulfosediminicola flagellatus IMCC35005,Heterodisulfide reductase alpha subunit 2,62.7,MISS
+Desulfosediminicola flagellatus IMCC35005,Heterodisulfide reductase alpha subunit 3,72.9,MISS
+Desulfosediminicola flagellatus IMCC35005,Heterodisulfide reductase alpha subunit 4,62.0,MISS
+Desulfosediminicola flagellatus IMCC35005,Mercury methylation corrinoid protein HgcA,50.1,MISS
+Desulfosediminicola flagellatus IMCC35005,Prx-like thiol:disulfide oxidoreductase,50.3,MISS
+Desulfosediminicola flagellatus IMCC35005,Rhodanase-related sulfurtransferase,53.6,MISS
+Desulfosediminicola flagellatus IMCC35005,Rhodanese-like domain-containing protein 1,43.3,MISS
+Desulfosediminicola flagellatus IMCC35005,Rhodanese-like domain-containing protein 2,46.4,MISS
+Desulfosediminicola flagellatus IMCC35005,Rhodanese-like domain-containing protein 3,58.6,MISS
+Desulfosediminicola flagellatus IMCC35005,Rhodanese-related sulfurtransferase COG0607 form 1,46.0,MISS
+Desulfosediminicola flagellatus IMCC35005,Selenophosphate synthetase 1,66.6,MISS
+Desulfosediminicola flagellatus IMCC35005,Selenophosphate synthetase 2,66.6,MISS
+Desulfosediminicola flagellatus IMCC35005,Selenoprotein W (SELENOW)-like protein,61.4,MISS
+Desulfosediminicola flagellatus IMCC35005,SO_0444 family Cu/Zn efflux transporter,58.8,MISS
+Desulfosediminicola flagellatus IMCC35005,UshA-like protein,32.4,MISS
+Desulfosediminicola ganghwensis IMCC35004,Rhodanese-related sulfurtransferase COG0607 form 2,59.5,MISS
+Desulfosediminicola ganghwensis IMCC35004,AhpC/TSA family protein,47.7,MISS
+Desulfosediminicola ganghwensis IMCC35004,Arsenate reductase-like protein,43.6,MISS
+Desulfosediminicola ganghwensis IMCC35004,Arsenite methyltransferase,50.7,MISS
+Desulfosediminicola ganghwensis IMCC35004,Coenzyme F420-reducing hydrogenase alpha subunit,81.1,MISS
+Desulfosediminicola ganghwensis IMCC35004,Coenzyme F420-reducing hydrogenase delta subunit 1,68.5,MISS
+Desulfosediminicola ganghwensis IMCC35004,Coenzyme F420-reducing hydrogenase delta subunit 2,79.6,MISS
+Desulfosediminicola ganghwensis IMCC35004,Coenzyme F420-reducing hydrogenase delta subunit 3,65.2,MISS
+Desulfosediminicola ganghwensis IMCC35004,Coenzyme F420-reducing hydrogenase delta subunit 4,78.4,MISS
+Desulfosediminicola ganghwensis IMCC35004,Coenzyme F420-reducing hydrogenase delta subunit 5,82.4,MISS
+Desulfosediminicola ganghwensis IMCC35004,Coenzyme F420-reducing hydrogenase delta subunit 6,63.4,MISS
+Desulfosediminicola ganghwensis IMCC35004,Coenzyme F420-reducing hydrogenase delta subunit 7,64.2,MISS
+Desulfosediminicola ganghwensis IMCC35004,cytochrome c family protein 1,65.0,MISS
+Desulfosediminicola ganghwensis IMCC35004,cytochrome c family protein 2,59.3,MISS
+Desulfosediminicola ganghwensis IMCC35004,DsbA-like protein,57.8,MISS
+Desulfosediminicola ganghwensis IMCC35004,DUF166 domain-containing protein,57.6,MISS
+Desulfosediminicola ganghwensis IMCC35004,DUF3179 domain-containing protein,,MISS
+Desulfosediminicola ganghwensis IMCC35004,Fe-S oxidoreductase-like protein 1,74.3,MISS
+Desulfosediminicola ganghwensis IMCC35004,Fe-S oxidoreductase-like protein 2,77.5,MISS
+Desulfosediminicola ganghwensis IMCC35004,Fe-S oxidoreductase-like protein 3,78.8,MISS
+Desulfosediminicola ganghwensis IMCC35004,Fe-S oxidoreductase-like protein 4,75.5,MISS
+Desulfosediminicola ganghwensis IMCC35004,Formate dehydrogenase alpha subunit 1,74.9,MISS
+Desulfosediminicola ganghwensis IMCC35004,Formate dehydrogenase alpha subunit 2,81.0,MISS
+Desulfosediminicola ganghwensis IMCC35004,Formate dehydrogenase alpha subunit 3,69.0,MISS
+Desulfosediminicola ganghwensis IMCC35004,Formate dehydrogenase alpha subunit 4,75.8,MISS
+Desulfosediminicola ganghwensis IMCC35004,HesB-like protein,55.4,MISS
+Desulfosediminicola ganghwensis IMCC35004,Heterodisulfide reductase alpha subunit 1,73.3,MISS
+Desulfosediminicola ganghwensis IMCC35004,Heterodisulfide reductase alpha subunit 2,60.1,MISS
+Desulfosediminicola ganghwensis IMCC35004,Heterodisulfide reductase alpha subunit 3,62.5,MISS
+Desulfosediminicola ganghwensis IMCC35004,Heterodisulfide reductase alpha subunit 4,61.2,MISS
+Desulfosediminicola ganghwensis IMCC35004,Mercury methylation corrinoid protein HgcA,52.1,MISS
+Desulfosediminicola ganghwensis IMCC35004,Peroxiredoxin (Prx),45.4,MISS
+Desulfosediminicola ganghwensis IMCC35004,Prx-like thiol:disulfide oxidoreductase,49.5,MISS
+Desulfosediminicola ganghwensis IMCC35004,Rhodanese-like domain-containing protein 1,42.1,MISS
+Desulfosediminicola ganghwensis IMCC35004,Rhodanese-like domain-containing protein 2,60.6,MISS
+Desulfosediminicola ganghwensis IMCC35004,Selenophosphate synthetase 1,64.7,MISS
+Desulfosediminicola ganghwensis IMCC35004,Selenophosphate synthetase 2,67.1,MISS
+Desulfosediminicola ganghwensis IMCC35004,Selenoprotein W (SELENOW)-like protein,52.8,MISS
+Desulfosediminicola ganghwensis IMCC35004,SO_0444 family Cu/Zn efflux transporter,59.7,MISS
+Desulfosediminicola ganghwensis IMCC35004,UshA-like protein,36.4,MISS
+Desulfomicrobium orale DSM 12838,Rhodanese-related sulfurtransferase COG0607 form 2,60.2,MISS
+Desulfomicrobium orale DSM 12838,Selenophosphate synthetase,66.4,MISS
+Desulfomicrobium orale DSM 12838,Hypothetical protein SAMN05660337_2214,46.8,MISS
+Desulfomicrobium orale DSM 12838,Hypothetical protein OS_HP3,,MISS
+Desulfomicrobium orale DSM 12838,HesB-like protein,82.5,MISS
+Desulfomicrobium orale DSM 12838,Formate dehydrogenase alpha subunit,88.0,MISS
+Salidesulfovibrio onnuriiensis IOR2,Coenzyme F420-reducing hydrogenase alpha subunit,84.0,MISS
+Salidesulfovibrio onnuriiensis IOR2,Coenzyme F420-reducing hydrogenase alpha subunit,82.0,MISS
+Salidesulfovibrio onnuriiensis IOR2,Coenzyme F420-reducing hydrogenase delta subunit,87.1,MISS
+Salidesulfovibrio onnuriiensis IOR2,Fe-S oxidoreductase-like protein,74.1,MISS
+Salidesulfovibrio onnuriiensis IOR2,Formate dehydrogenase alpha subunit,82.0,MISS
+Salidesulfovibrio onnuriiensis IOR2,HesB-like protein,62.4,MISS
+Salidesulfovibrio onnuriiensis IOR2,Heterodisulfide reductase alpha subunit,72.2,MISS
+Salidesulfovibrio onnuriiensis IOR2,Hypothetical protein OS_HP3,,MISS
+Salidesulfovibrio onnuriiensis IOR2,Hypothetical protein SAMN05660337_2214,37.5,MISS
+Salidesulfovibrio onnuriiensis IOR2,Selenophosphate synthetase,66.8,MISS
+Desulfuromonas soudanensis WTL,Tetrathionate reductase family octaheme c-type cytochrome,62.9,MISS
+Desulfuromonas soudanensis WTL,Selenoprotein W (SELENOW)-like protein,43.8,MISS
+Desulfuromonas soudanensis WTL,Selenophosphate synthetase,57.7,MISS
+Desulfuromonas soudanensis WTL,Prx-like thiol:disulfide oxidoreductase,50.0,MISS
+Desulfuromonas soudanensis WTL,Peroxiredoxin (Prx) 1,45.0,MISS
+Desulfuromonas soudanensis WTL,Peroxiredoxin (Prx) 2,35.2,MISS
+Desulfuromonas soudanensis WTL,Hypothetical protein predicted in Geobacter lovleyi,64.0,MISS
+Desulfuromonas soudanensis WTL,HesB-like protein,49.5,MISS
+Desulfuromonas soudanensis WTL,Glutathione S-transferase-like (GST-like),52.1,MISS
+Desulfuromonas soudanensis WTL,Formate dehydrogenase alpha subunit 1,64.5,MISS
+Desulfuromonas soudanensis WTL,Formate dehydrogenase alpha subunit 2,67.0,MISS
+Desulfuromonas soudanensis WTL,DsbG-like protein,44.4,MISS
+Desulfuromonas soudanensis WTL,Distant Alkylhydroperoxidase (AhpD) homolog,81.0,MISS
+Geobacter sulfurreducens PL,AhpC/TSA family protein,58.3,MISS
+Geobacter sulfurreducens PL,cytochrome c family protein,84.4,MISS
+Geobacter sulfurreducens PL,Distant Alkylhydroperoxidase (AhpD) homolog,88.1,MISS
+Geobacter sulfurreducens PL,HesB-like protein,57.4,MISS
+Geobacter sulfurreducens PL,Prx-like thiol:disulfide oxidoreductase,69.8,MISS
+Geobacter sulfurreducens PL,Rhodanese-like domain-containing protein,36.6,MISS
+Geobacter sulfurreducens PL,Selenophosphate synthetase,80.4,MISS
+Geobacter sulfurreducens PL,Selenoprotein W (SELENOW)-like protein,,MISS
+Syntrophotalea acetylenica DSM 3246,Selenophosphate synthetase,74.4,MISS
+Syntrophotalea acetylenica DSM 3246,Thiol:disulfide interchange protein,38.9,MISS
+Syntrophotalea acetylenica DSM 3246,Formate dehydrogenase alpha subunit 1,64.3,MISS
+Thermodesulfobium sp. clean6954,Peroxiredoxin (Prx),87.5,MISS
+Thermodesulfobium sp. clean6954,Formate dehydrogenase alpha subunit,49.1,MISS
+Thermodesulfobium sp. clean6954,Hypothetical protein predicted in Moorella thermoacetica,,MISS
+Thermodesulfobium sp. clean6954,(2Fe-2S)-binding protein (copper chaperone Copz family) form 1,51.0,MISS
+candidate division LCP-89 bacterium B3_LCP,Selenophosphate synthetase,43.1,MISS
+candidate division LCP-89 bacterium B3_LCP,Peroxiredoxin (Prx),42.5,MISS
+candidate division LCP-89 bacterium B3_LCP,Selenophosphate synthetase,50.9,MISS
+candidate division LCP-89 bacterium B3_LCP,UGC-containing Prx-like protein,34.9,MISS
+candidate division LCP-89 bacterium M8-62_Bin_262,Hypothetical protein predicted in Geobacter lovleyi,,MISS
+candidate division LCP-89 bacterium M8-62_Bin_262,Selenophosphate synthetase,52.2,MISS
+candidate division LCP-89 bacterium M8-62_Bin_262,Peroxiredoxin (Prx),39.1,MISS
+candidate division LCP-89 bacterium M8-62_Bin_262,UGC-containing Prx-like protein 1,32.9,MISS
+candidate division LCP-89 bacterium M8-62_Bin_262,UGC-containing Prx-like protein 2,32.9,MISS
+candidate division LCP-89 bacterium M8-62_Bin_262,UGC-containing Prx-like protein 3,50.0,MISS
+candidate division LCP-89 bacterium M8-62_Bin_262,Hypothetical protein predicted in Geobacter lovleyi,57.1,MISS
+candidate division LCP-89 bacterium M8-62_Bin_262,Thiol:disulfide interchange protein,,MISS

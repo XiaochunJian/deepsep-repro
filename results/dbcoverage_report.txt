@@ -1,0 +1,73 @@
+DataS1 解析: 298 条蛋白序列，来自 20 个物种
+序列长度: 最短 28 aa，中位 294 aa，最长 1494 aa
+
+查询文件: G:\研究生进组\dbcoverage_query.fasta (298 条)
+运行 DIAMOND（加载 1.38 GB 库需要约 90 秒）...
+
+======== 同源库覆盖度 ========
+  已知硒蛋白序列      : 298
+  命中 (pident >= 90%): 27
+  未命中/偏低         : 271
+  覆盖率              : 9.1%
+
+======== best-hit pident 分布（判断"库覆盖"与"数据泄漏"）========
+  阈值             条数       占比
+  >= 30%        285    95.6%
+  >= 40%        270    90.6%
+  >= 50%        237    79.5%
+  >= 60%        186    62.4%
+  >= 70%        124    41.6%
+  >= 80%         74    24.8%
+  >= 90%         27     9.1%
+  >= 95%         17     5.7%
+  >= 99%         12     4.0%
+  >= 100%        11     3.7%
+  中位 66.6%  最大 100.0%  完全无命中 13 条
+  解读：高阈值(>=90%)占比低 → 测试物种序列未被原样收录进同源库；
+        低阈值(>=30%)占比高 → 远缘同源信号充足，同源过滤有依据。
+
+按物种：
+  Afipia carboxidovorans OM5                             2/3  
+  Aminobacterium sp. MB27-C1                             2/13 
+  Cloacibacillus porcorum CL-84 (T)                      0/18 
+  Desulfolithobacter dissulfuricans GF1                  0/22 
+  Desulfomicrobium orale DSM 12838                       0/6  
+  Desulfosarcina ovata subsp. ovata oXyS1                4/24 
+  Desulfosarcina sp. BuS5                                0/15 
+  Desulfosarcina widdelii PP31                           8/38 
+  Desulfosediminicola flagellatus IMCC35005              0/43 
+  Desulfosediminicola ganghwensis IMCC35004              0/40 
+  Desulfuromonas soudanensis WTL                         0/13 
+  Geobacter sulfurreducens PL                            5/13 
+  Occallatibacter riparius DSM 25168                     0/2  
+  Salidesulfovibrio onnuriiensis IOR2                    0/10 
+  Syntrophotalea acetylenica DSM 3246                    2/5  
+  Thermodesulfobium sp. clean6954                        0/4  
+  Treponema pedis str. T A4                              3/9  
+  Treponema sp. OMZ 790                                  1/8  
+  candidate division LCP-89 bacterium B3_LCP             0/4  
+  candidate division LCP-89 bacterium M8-62_Bin_262      0/8  
+
+未命中清单（前 20 条）：
+  Occallatibacter riparius DSM 25168       AhpD-like protein            pident=62.4
+  Occallatibacter riparius DSM 25168       Deiodinase-like protein      pident=69.5
+  Afipia carboxidovorans OM5               Formate dehydrogenase alpha  pident=56.6
+  Treponema pedis str. T A4                Glycine reductase complex se pident=88.5
+  Treponema pedis str. T A4                Glycine reductase complex se pident=86.9
+  Treponema pedis str. T A4                Glycine reductase complex se pident=71.1
+  Treponema pedis str. T A4                Glycine reductase complex se pident=80.2
+  Treponema pedis str. T A4                Hypothetical protein predict pident=46.7
+  Treponema pedis str. T A4                Arsenite methyltransferase   pident=66.1
+  Treponema sp. OMZ 790                    Selenophosphate synthetase   pident=75.1
+  Treponema sp. OMZ 790                    Hypothetical protein predict pident=70.7
+  Treponema sp. OMZ 790                    Hypothetical protein predict pident=None
+  Treponema sp. OMZ 790                    Thioredoxin (Trx)            pident=77.1
+  Treponema sp. OMZ 790                    Arsenite methyltransferase   pident=87.2
+  Treponema sp. OMZ 790                    Selenophosphate synthetase   pident=68.4
+  Treponema sp. OMZ 790                    Glycine reductase complex se pident=80.7
+  Aminobacterium sp. MB27-C1               Glycine reductase complex se pident=88.5
+  Aminobacterium sp. MB27-C1               Glycine reductase complex se pident=72.8
+  Aminobacterium sp. MB27-C1               Glycine reductase complex se pident=56.0
+  Aminobacterium sp. MB27-C1               Glycine reductase complex se pident=47.2
+
+明细: G:\研究生进组\dbcoverage_summary.csv
