@@ -95,9 +95,6 @@ TP = 5    FP = 0    FN = 0    Precision = Recall = F1 = 1.000
 | 3 | `prediction/main.py` | `batch_size=1024` 写死 | 6 GB 显存下峰值 10.4 GB，**慢 9 倍**（6.3 → 57.8 ms/条） |
 | 4 | `prediction/creat_ORF.py` | 把 TGA 当终止符；起始密码子仅 ATG/GTG/TTG | 含 2 个 Sec 的蛋白被截断（合成数据实测：多 Sec 候选 0 条） |
 
-问题 1 最严重：不修则程序"看起来成功"，最终结果却是空文件——任何使用 NCBI MAG 序列的人都会踩到。
-另有 7 处硬编码/兼容性问题（作者个人 Linux 路径、`../model` 相对路径、`threads=160`、`ori_ORF` 缺列、
-`position_ids` 不兼容等），一并包含在补丁中。
 
 ---
 
